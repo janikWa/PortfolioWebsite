@@ -192,6 +192,10 @@
         de: "Website für einen Landmaschinen- und Gartengerätehändler aus Rheinzabern: Sortiment und Marken, Werkstatt mit TÜV-Terminanfrage, Öffnungsstatus und Anfrageformular.",
         en: "Website for an agricultural machinery and garden equipment dealer in Rheinzabern, Germany: product range and brands, workshop with MOT appointment requests, live opening status and an enquiry form."
       },
+      ref3_desc: {
+        de: "Website für einen Lauf- und Triathlon-Coach aus Herxheim: Laktat-Feldstufentest mit interaktiver Laktatkurve, Pulszonen, Preise, Coaching und Anfrageformular.",
+        en: "Website for a running and triathlon coach in Herxheim, Germany: lactate field test with an interactive lactate curve, heart rate zones, prices, coaching and an enquiry form."
+      },
       teaser_p1: {
         de: "<strong>Hi, ich bin Janik</strong> – ich studiere Wirtschaftsingenieurwesen (M.Sc.) am KIT und komme aus der Data Science. Ich baue Websites, Automationen und individuelle Tools für Selbstständige und kleine Betriebe.",
         en: "<strong>Hi, I’m Janik</strong> — I’m studying Industrial Engineering (M.Sc.) at KIT and come from a data science background. I build websites, automation and custom tools for freelancers and small businesses."
