@@ -1,0 +1,7 @@
+{
+  "enabledPlugins": {
+    "jw-web@jw": true,
+    "frontend-design@claude-plugins-official": true,
+    "jw-office@jw": true
+  }
+}
